@@ -1,0 +1,8 @@
+2026/11/10-00:48:43.739 16ad Reusing MANIFEST /home/vyke/.config/Notion/Partitions/notion/Local Storage/leveldb/MANIFEST-000001
+2026/11/10-00:48:43.739 16ad Recovering log #4
+2026/11/10-00:48:43.740 16ad Reusing old log /home/vyke/.config/Notion/Partitions/notion/Local Storage/leveldb/000004.log 
+2026/11/10-00:50:44.125 16ad Level-0 table #8: started
+2026/11/10-00:50:44.129 16ad Level-0 table #8: 20290 bytes OK
+2026/11/10-00:50:44.130 16ad Delete type=0 #4
+2026/11/10-02:56:29.252 16ad Level-0 table #10: started
+2026/11/10-02:56:29.255 16ad Level-0 table #10: 10733 bytes OK

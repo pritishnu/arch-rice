@@ -1,0 +1,80 @@
+{
+  "geometry-of-main_window_geometry": {
+    "frame_geometry": {
+      "height": 534,
+      "width": 882,
+      "x": 0,
+      "y": 0
+    },
+    "full_screened": false,
+    "geometry": {
+      "height": 534,
+      "width": 882,
+      "x": 0,
+      "y": 0
+    },
+    "maximized": true,
+    "normal_geometry": {
+      "height": 534,
+      "width": 882,
+      "x": 0,
+      "y": 0
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAAAAAAAAAAAAA3EAAAIVAAAAAAAAAAAAAANxAAACFQAAAAACAAAAA3kAAAAAAAAAAAAAA3EAAAIV"
+    },
+    "screen": {
+      "depth": 32,
+      "device_pixel_ratio": 3.6,
+      "geometry_in_logical_pixels": {
+        "height": 556,
+        "width": 889,
+        "x": 0,
+        "y": 0
+      },
+      "index_in_screens_list": 0,
+      "manufacturer": "Samsung Display Corp.",
+      "model": "ATNA60HR01-0 ",
+      "name": "eDP-1",
+      "serial": "",
+      "size_in_logical_pixels": {
+        "height": 556,
+        "width": 889
+      },
+      "virtual_geometry": {
+        "height": 556,
+        "width": 889,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "main_window_state": {
+    "__class__": "bytearray",
+    "__value__": "AAAA/wAAAAH9AAAAAgAAAAAAAAAAAAAAAPwCAAAAAvsAAAAQAHQAbwBjAC0AZABvAGMAawAAAAAA/////wAAAIYA////+wAAABYAcwBlAGEAcgBjAGgALQBkAG8AYwBrAAAAAAD/////AAAAlAD///8AAAABAAAAAAAAAAD8AgAAAAT7AAAAFgBsAG8AbwBrAHUAcAAtAGQAbwBjAGsAAAAAAP////8AAACXAP////sAAAAcAGIAbwBvAGsAbQBhAHIAawBzAC0AZABvAGMAawAAAAAA/////wAAAOYA////+wAAABwAaQBuAHMAcABlAGMAdABvAHIALQBkAG8AYwBrAAAAAAD/////AAAAEgD////7AAAAHgBoAGkAZwBoAGwAaQBnAGgAdABzAC0AZABvAGMAawAAAAAA/////wAAAM8A////AAADcgAAAhYAAAAEAAAABAAAAAgAAAAI/AAAAAEAAAAAAAAAAQAAAB4AYQBjAHQAaQBvAG4AcwBfAHQAbwBvAGwAYgBhAHICAAAAAP////8AAAAAAAAAAA=="
+  },
+  "old_prefs_migrated": true,
+  "session_data": {
+    "base_font_size": 8,
+    "controls_help_shown_count": 2,
+    "standalone_font_settings": {},
+    "standalone_misc_settings": {
+      "remember_last_read": true,
+      "remember_window_geometry": false,
+      "save_annotations_in_ebook": true,
+      "singleinstance": false
+    },
+    "standalone_recently_opened": [
+      {
+        "authors": [
+          "Kenneth Rosens"
+        ],
+        "key": "/home/vyke/Calibre Library/Kenneth Rosens/Discrete Mathematics - Kenneth H. Rosen (2)/Discrete Mathematics - Kenneth H. Rosen - Kenneth Rosens.epub",
+        "pathtoebook": "/home/vyke/Calibre Library/Kenneth Rosens/Discrete Mathematics - Kenneth H. Rosen (2)/Discrete Mathematics - Kenneth H. Rosen - Kenneth Rosens.epub",
+        "timestamp": "2026-11-09T20:31:56.107Z",
+        "title": "Discrete Mathematics - Kenneth H. Rosen"
+      }
+    ]
+  }
+}

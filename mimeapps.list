@@ -15,6 +15,9 @@ video/mp4=vlc.desktop
 x-scheme-handler/notion=notion.desktop
 x-scheme-handler/notion-agents=notion.desktop
 application/lrf=calibre-lrfviewer.desktop
+x-scheme-handler/readest=readest-handler.desktop
+x-scheme-handler/readest-onedrive=readest-handler.desktop
+x-scheme-handler/com.googleusercontent.apps.209390247301-ctpmep68ppfa56r1b8tr35e4qi4p60kq=readest-handler.desktop
 
 [Added Associations]
 x-scheme-handler/http=zen.desktop;
