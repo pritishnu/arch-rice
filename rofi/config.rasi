@@ -1,159 +1,105 @@
-//@theme "/home/vyke/.local/share/rofi/themes/spotlight-dark.rasi"
-
 configuration {
-    modi: "drun,run,window,filebrowser";
-    font: "JetBrainsMono Nerd Font 11";
+    modi: "drun,run,window";
     show-icons: true;
-    icon-theme: "Papirus";
-    terminal: "alacritty";
-
+    icon-theme: "Papirus-Dark";
     drun-display-format: "{name}";
-    disable-history: false;
-    sidebar-mode: true;
-    sort: true;
-    sorting-method: "fzf";
-    matching: "fuzzy";
-
-    window-format: "{w}  ·  {c}  ·  {t}";
-
-    display-drun: "󰀻  Apps";
-    display-run: "󰆍  Run";
-    display-window: "󰖯  Windows";
-    display-filebrowser: "󰉋  Files";
+    display-drun: "  ";
+    display-run: "  ";
+    display-window: "  ";
+    font: "JetBrainsMono Nerd Font 11";
 }
 
-/* Kanagawa Dragon palette */
 * {
-    bg:              #181616;
-    bg-alt:          #22211f;
-    surface:         #282727;
-    surface-hover:   #30332d;
-    fg:              #c5c9c5;
-    muted:           #737c73;
-    accent:          #87a987;
-    accent-alt:      #8ea4a2;
-    red:             #c4746e;
-    gold:            #c4b28a;
+    bg:        #232a2eCC;   /* window, 80% opacity */
+    bg-alt:    #343f44E6;   /* search bar, ~90% so it still stands out */
+    fg:        #d3c6aa;
+    fg-dim:    #9da9a0;
+    accent:    #a7c080;
+    accent-2:  #83c092;
+    sel-bg:    #a7c08038;
+    border:    #a7c08066;
 
     background-color: transparent;
     text-color: @fg;
 }
 
 window {
-    location: center;
-    anchor: center;
-    fullscreen: false;
-    width: 640px;
-
-    border: 1px;
-    border-color: #45483f;
-    border-radius: 18px;
+    width: 320px;
     background-color: @bg;
-    padding: 0px;
+    border: 2px;
+    border-color: @border;
+    border-radius: 16px;
 }
 
 mainbox {
-    background-color: @bg;
-    padding: 20px;
-    spacing: 14px;
-    children: [ "inputbar", "listview", "mode-switcher" ];
+    background-color: transparent;
+    padding: 14px;
+    spacing: 12px;
+    children: [inputbar, listview];
 }
 
 inputbar {
     background-color: @bg-alt;
-    border: 1px;
-    border-color: #3b3b35;
-    border-radius: 12px;
-    padding: 13px 15px;
-    spacing: 12px;
-    children: [ "prompt", "entry" ];
+    border-radius: 10px;
+    padding: 10px 14px;
+    spacing: 8px;
+    children: [prompt, entry];
 }
 
 prompt {
-    font: "JetBrainsMono Nerd Font Bold 12";
-    text-color: @accent;
     background-color: transparent;
+    text-color: @accent-2;
 }
 
 entry {
-    font: "JetBrainsMono Nerd Font 11";
-    text-color: @fg;
-    placeholder: "Search applications...";
-    placeholder-color: @muted;
-    cursor: text;
     background-color: transparent;
+    text-color: @fg;
+    placeholder: "Search...";
+    placeholder-color: @fg-dim;
 }
 
 listview {
-    columns: 1;
-    lines: 7;
-    spacing: 5px;
-    cycle: true;
-    dynamic: true;
-    scrollbar: false;
-    layout: vertical;
-    fixed-height: true;
-    fixed-columns: true;
     background-color: transparent;
+    border: 0px;
+    padding: 0px;
+    lines: 7;
+    columns: 1;
+    spacing: 4px;
+    scrollbar: false;
 }
 
 element {
-    orientation: horizontal;
-    spacing: 12px;
-    padding: 10px 12px;
-    border: 1px;
-    border-color: transparent;
+    padding: 8px 12px;
     border-radius: 10px;
-    background-color: transparent;
-    cursor: pointer;
+    spacing: 12px;
 }
 
-element normal.normal {
+element normal.normal,
+element normal.urgent,
+element normal.active,
+element alternate.normal,
+element alternate.urgent,
+element alternate.active {
     background-color: transparent;
     text-color: @fg;
 }
 
-element alternate.normal {
-    background-color: #1d1c1a;
-    text-color: @fg;
-}
-
-element selected.normal {
-    background-color: @surface-hover;
-    border-color: #53634e;
+element selected.normal,
+element selected.urgent,
+element selected.active {
+    background-color: @sel-bg;
     text-color: @accent;
+    border: 0px 0px 0px 3px;
+    border-color: @accent;
 }
 
 element-icon {
-    size: 26px;
-    cursor: inherit;
+    size: 28px;
     background-color: transparent;
 }
 
 element-text {
-    vertical-align: 0.5;
-    cursor: inherit;
+    background-color: transparent;
     text-color: inherit;
-    background-color: transparent;
-}
-
-mode-switcher {
-    spacing: 8px;
-    background-color: transparent;
-}
-
-button {
-    padding: 9px 10px;
-    border: 1px;
-    border-color: #393832;
-    border-radius: 9px;
-    background-color: @bg-alt;
-    text-color: @muted;
-    cursor: pointer;
-}
-
-button selected {
-    background-color: #30382e;
-    border-color: @accent;
-    text-color: @accent;
+    vertical-align: 0.5;
 }

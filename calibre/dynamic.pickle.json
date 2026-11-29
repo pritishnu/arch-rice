@@ -1,18 +1,16 @@
 {
   "add books dialog dir": "/home/vyke/work/study resources/ebooks",
   "add books dialog dir-last-used-filter-spec-all-files": false,
+  "choose library location": "/home/vyke/library",
   "notified-version-updates": {
     "__class__": "set",
     "__value__": [
-      "9.18"
+      "9.18",
+      "9.19"
     ]
   },
   "save to disk dialog": "/home/vyke/work/study resources/ebooks",
   "sort_history": [
-    [
-      "timestamp",
-      false
-    ],
     [
       "timestamp",
       false

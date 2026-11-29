@@ -1,5 +1,6 @@
 {
   "add_formats_to_existing": false,
+  "add_new_book_tags_when_importing_books": false,
   "case_sensitive": false,
   "check_for_dupes_on_ctl": false,
   "database_path": "/home/vyke/library1.db",
@@ -26,7 +27,7 @@
   "installation_uuid": "ef8b1d88-afac-4ea0-bcfd-5622a4d37624",
   "isbndb_com_key": "",
   "language": "en",
-  "library_path": "/home/vyke/Calibre Library",
+  "library_path": "/home/vyke/library",
   "limit_search_columns": false,
   "limit_search_columns_to": [
     "title",

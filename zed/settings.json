@@ -98,7 +98,7 @@
   "proxy": "",
   "disable_ai": false,
   "project_panel": {
-    "default_width": 240.0,
+    "default_width": 220.0,
     "dock": "left"
   },
   "pane_split_direction_vertical": "right",

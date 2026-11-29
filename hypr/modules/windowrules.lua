@@ -30,7 +30,7 @@ hl.window_rule({
 -- Set opacity to 1.0 active, 0.5 inactive and 0.8 fullscreen for kitty
 hl.window_rule({
   match   = { class = "kitty" },
-  opacity = "0.90 override 0.6 override 0.8 override",
+  opacity = "0.9 override 0.7 override 0.8 override",
 })
 
 -- Set rounding to 10 for kitty
@@ -74,4 +74,4 @@ hl.config({
 
 hl.env("GTK_USE_PORTAL", "1.8")
 hl.env("GDK_SCALE", "1.8")
-hl.env("QT_SCALE_FACTOR", "1.8")
+hl.env("QT_SCALE_FACTOR", "1")
