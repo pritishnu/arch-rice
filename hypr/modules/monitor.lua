@@ -55,7 +55,7 @@ end
 local sdr = load_sdr()
 
 -- apply the saved value at startup / config reload
-hl.monitor(monitor_cfg(sdr))
+hl.monitor(monitor_cfg(sdr))  --do not remove this line because it helps to save the brightness level
 
 local function set_sdr(step)
     sdr = math.max(0.2, math.min(2.0, sdr + step))
